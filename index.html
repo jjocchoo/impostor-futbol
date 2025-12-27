@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Impostor Fútbol</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+
+  <h1>Impostor Fútbol ⚽</h1>
+
+  <!-- CONFIGURACIÓN -->
+  <div id="configuracion">
+    <input type="number" id="numJugadores" placeholder="Número de jugadores">
+    <input type="number" id="numImpostores" placeholder="Número de impostores">
+    <button id="iniciarJuego">Iniciar juego</button>
+  </div>
+
+  <!-- JUEGO -->
+  <h2 id="nombre"></h2>
+
+  <img id="foto" style="display:none">
+
+  <div id="rol" style="display:none"></div>
+
+  <button id="verRol" style="display:none">Ver mi rol</button>
+  <button id="ocultarRol" style="display:none">Siguiente</button>
+
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
